@@ -26,7 +26,7 @@ app.use('/api/products' , productRoute);
 app.use('/api/carts' , cartRoute);
 
 //checkout
-app.use('/pai/checkout' , checkoutRoute);
+app.use('/api/checkout' , checkoutRoute);
 
 //Category
 app.use('/api/category' , categoryRoute);
